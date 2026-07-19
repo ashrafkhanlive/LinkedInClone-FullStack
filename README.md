@@ -1,335 +1,350 @@
-<div align="center">
+# 💼 LinkedIn Clone – Full Stack Professional Networking Platform
 
-# 💼 LinkedIn Clone Backend
+### 🚀 A production-ready LinkedIn-inspired social networking platform built with **Spring Boot**, **React**, **MySQL**, **Redis**, **Apache Kafka**, **JWT Authentication**, **Docker**, and modern cloud-ready architecture.
 
-### A scalable RESTful backend inspired by LinkedIn
+<p align="center">
 
-Built with **Spring Boot**, **Spring Security**, **JWT Authentication**, **MySQL**, and **OpenAPI (Swagger)**
+![Java](https://img.shields.io/badge/Java-21-orange?style=for-the-badge\&logo=openjdk)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.x-6DB33F?style=for-the-badge\&logo=springboot)
+![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge\&logo=react)
+![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge\&logo=mysql)
+![Redis](https://img.shields.io/badge/Redis-Cache-DC382D?style=for-the-badge\&logo=redis)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-Streaming-231F20?style=for-the-badge\&logo=apachekafka)
+![Docker](https://img.shields.io/badge/Docker-Container-2496ED?style=for-the-badge\&logo=docker)
+![JWT](https://img.shields.io/badge/Auth-JWT-blue?style=for-the-badge)
+![Swagger](https://img.shields.io/badge/API-OpenAPI-green?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)
 
-![Java](https://img.shields.io/badge/Java-21-orange)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.x-brightgreen)
-![Maven](https://img.shields.io/badge/Maven-Build-red)
-![JWT](https://img.shields.io/badge/Auth-JWT-blue)
-![License](https://img.shields.io/badge/License-MIT-green)
-
-</div>
-
----
-
-# 📖 About
-
-**LinkedIn Clone Backend** is a full-featured REST API that powers a professional networking platform similar to LinkedIn.
-
-The application provides secure authentication, user profile management, social networking, content sharing, notifications, and group collaboration while following modern Spring Boot development practices.
-
-The project is designed using a layered architecture to ensure maintainability, scalability, and clean separation of responsibilities.
+</p>
 
 ---
 
-# ✨ Features
+# 🌟 Overview
 
-## 🔐 Authentication & Security
+**LinkedIn Clone** is a modern **full-stack professional networking platform** inspired by LinkedIn.
 
-- User Registration
-- Secure Login
-- JWT Authentication
-- Refresh Tokens
-- Email Verification
-- Forgot Password
-- Password Reset
-- Logout
+It demonstrates enterprise-level backend architecture with a responsive React frontend, secure authentication, asynchronous event-driven communication, caching, scalable REST APIs, and production-ready deployment.
+
+The project follows clean architecture principles, making it easy to maintain, extend, and deploy.
 
 ---
 
-## 👤 User Management
+# ✨ Key Features
 
-- View User Profile
-- Update Personal Information
-- Search Users
-- Public User Profiles
+## 🔐 Authentication
+
+* JWT Authentication
+* Refresh Tokens
+* Google OAuth Login
+* Email Verification
+* Forgot Password
+* Password Reset
+* Secure Logout
+* Role-Based Authorization
 
 ---
 
-## 🖼 Profile Management
+## 👤 Profile Management
 
-- Edit Profile
-- Upload Profile Picture
-- Upload Cover Image
-- Professional Summary
+* Professional Profile
+* Cover Image
+* Profile Picture
+* About Section
+* Headline
+* Contact Information
+* Custom Profile URL
 
 ---
 
 ## 💼 Experience
 
-- Add Experience
-- Update Experience
-- Delete Experience
-- View User Experience
+* Add Experience
+* Edit Experience
+* Delete Experience
+* Company Details
+* Employment History
 
 ---
 
 ## 🎓 Education
 
-- Add Education
-- Update Education
-- Delete Education
-- View Education History
+* Add Education
+* Update Education
+* Delete Education
+* Certifications
 
 ---
 
 ## 🧠 Skills
 
-- Add Skills
-- Update Skills
-- Remove Skills
-- View User Skills
+* Add Skills
+* Remove Skills
+* Skill Endorsements
 
 ---
 
 ## 📝 Posts
 
-- Create Posts
-- Edit Posts
-- Delete Posts
-- News Feed
-- User Timeline
+* Create Posts
+* Rich Text Support
+* Image Upload
+* Edit Posts
+* Delete Posts
+* Personalized Feed
+* Infinite Scrolling
 
 ---
 
-## 💬 Comments
+## ❤️ Engagement
 
-- Add Comments
-- Update Comments
-- Delete Comments
-- View Comments
-
----
-
-## ❤️ Social Engagement
-
-- Like Posts
-- Unlike Posts
-- Share Posts
+* Like Posts
+* Comment
+* Share Posts
+* Save Posts
+* Repost
 
 ---
 
-## 🤝 Professional Networking
+## 🤝 Networking
 
-- Send Connection Requests
-- Accept Requests
-- Reject Requests
-- View Connections
-
----
-
-## 👥 Follow System
-
-- Follow Users
-- Unfollow Users
-- Followers List
-- Following List
+* Send Connection Request
+* Accept / Reject Requests
+* Mutual Connections
+* Suggestions
+* Follow / Unfollow Users
 
 ---
 
-## 🌐 Groups
+## 👥 Groups
 
-- Create Groups
-- Join Groups
-- Leave Groups
-- Search Groups
+* Create Groups
+* Join Groups
+* Leave Groups
+* Group Posts
+* Member Management
+
+---
+
+## 💬 Messaging *(Coming Soon)*
+
+* One-to-One Chat
+* Online Status
+* Typing Indicator
+* Read Receipts
 
 ---
 
 ## 🔔 Notifications
 
-- Real-time Notification APIs
-- Mark Notifications as Read
+* Real-Time Notifications
+* Read / Unread Status
+* Kafka Event Processing
 
 ---
 
 ## 🔍 Search
 
-- Search Users
-- Search Posts
+* Search Users
+* Search Posts
+* Search Companies
+* Search Groups
 
 ---
 
-# 🏗 Architecture
+# ⚡ Backend Highlights
 
-```
-Client
-   │
-   ▼
-REST Controllers
-   │
-   ▼
-Service Layer
-   │
-   ▼
-Repository Layer
-   │
-   ▼
-MySQL Database
-```
+* RESTful API Design
+* Layered Architecture
+* DTO Pattern
+* Global Exception Handling
+* Bean Validation
+* Spring Security
+* JWT Authentication
+* Redis Caching
+* Kafka Event Streaming
+* File Upload APIs
+* Pagination & Sorting
+* OpenAPI Documentation
 
-### Project Structure
+---
 
-```
-src
- ├── config
- ├── controller
- ├── dto
- ├── entity
- ├── exception
- ├── repository
- ├── security
- ├── service
- └── util
+# 🎨 Frontend Highlights
+
+* React 19
+* Responsive UI
+* Modern Dashboard
+* Dark Mode
+* Infinite Scroll
+* Optimistic UI Updates
+* Protected Routes
+* API Integration
+* Reusable Components
+* Loading Skeletons
+* Toast Notifications
+
+---
+
+# 🏗 System Architecture
+
+```text
+                React Frontend
+                      │
+                      ▼
+             Spring Boot REST API
+                      │
+      ┌───────────────┼───────────────┐
+      ▼               ▼               ▼
+   MySQL          Redis Cache      Kafka
+      │               │               │
+      └───────────────┼───────────────┘
+                      ▼
+               Background Services
 ```
 
 ---
 
-# 🛠 Technology Stack
+# 📂 Project Structure
 
-| Technology | Purpose |
-|------------|----------|
-| Java 21 | Programming Language |
-| Spring Boot | Backend Framework |
-| Spring Security | Security |
-| JWT | Authentication |
-| Spring Data JPA | Database ORM |
-| Hibernate | ORM Framework |
-| MySQL | Database |
-| Maven | Dependency Management |
-| Swagger/OpenAPI | API Documentation |
+```text
+linkedin-clone
+│
+├── backend
+│   ├── config
+│   ├── controller
+│   ├── dto
+│   ├── entity
+│   ├── repository
+│   ├── security
+│   ├── service
+│   ├── kafka
+│   ├── redis
+│   └── util
+│
+├── frontend
+│   ├── src
+│   ├── components
+│   ├── pages
+│   ├── hooks
+│   ├── services
+│   ├── context
+│   ├── assets
+│   └── layouts
+│
+└── docker
+```
 
 ---
 
-# 🚀 Getting Started
+# 🛠 Tech Stack
 
-## Clone Repository
+| Category         | Technology                     |
+| ---------------- | ------------------------------ |
+| Frontend         | React 19, React Router, Axios  |
+| Backend          | Spring Boot 3, Spring Security |
+| Language         | Java 21                        |
+| Database         | MySQL                          |
+| Cache            | Redis                          |
+| Messaging        | Apache Kafka                   |
+| ORM              | Hibernate, Spring Data JPA     |
+| Authentication   | JWT                            |
+| API Docs         | Swagger / OpenAPI              |
+| Build Tool       | Maven                          |
+| Containerization | Docker                         |
+| Version Control  | Git & GitHub                   |
+
+---
+
+# 🚀 Features at a Glance
+
+| Module             | Status |
+| ------------------ | ------ |
+| Authentication     | ✅      |
+| User Profiles      | ✅      |
+| Posts              | ✅      |
+| Comments           | ✅      |
+| Likes              | ✅      |
+| Connections        | ✅      |
+| Followers          | ✅      |
+| Groups             | ✅      |
+| Notifications      | ✅      |
+| Redis Cache        | ✅      |
+| Kafka Events       | ✅      |
+| File Upload        | ✅      |
+| Swagger Docs       | ✅      |
+| Docker             | ✅      |
+| Chat               | 🚧     |
+| AI Recommendations | 🚧     |
+
+---
+
+# 🚀 Quick Start
+
+### Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/linkedin-clone-backend.git
-```
+git clone https://github.com/ashrafkhanlive/Linkedin-Backend.git
 
-Move into project directory
-
-```bash
-cd linkedin-clone-backend
+cd Linkedin-Backend
 ```
 
 ---
 
-# ⚙ Configuration
-
-Configure your database inside:
-
-```
-application.properties
-```
-
-Example
+### Configure Environment
 
 ```properties
 spring.datasource.url=jdbc:mysql://localhost:3306/linkedin_clone
+
 spring.datasource.username=root
-spring.datasource.password=yourpassword
+
+spring.datasource.password=password
 
 spring.jpa.hibernate.ddl-auto=update
+
+spring.redis.host=localhost
+
+spring.kafka.bootstrap-servers=localhost:9092
 ```
 
 ---
 
-# ▶ Running the Project
-
-Using Maven Wrapper
-
-Linux/macOS
-
-```bash
-./mvnw spring-boot:run
-```
-
-Windows
-
-```bash
-mvnw.cmd spring-boot:run
-```
-
-Or
+### Run Backend
 
 ```bash
 mvn clean install
+
 mvn spring-boot:run
+```
+
+---
+
+### Run Frontend
+
+```bash
+npm install
+
+npm run dev
 ```
 
 ---
 
 # 📚 API Documentation
 
-Swagger UI
-
-```
-http://localhost:8080/swagger-ui/index.html
-```
-
-OpenAPI Specification
-
-```
-http://localhost:8080/v3/api-docs
-```
+| Service    | URL                                           |
+| ---------- | --------------------------------------------- |
+| Swagger UI | `http://localhost:8080/swagger-ui/index.html` |
+| OpenAPI    | `http://localhost:8080/v3/api-docs`           |
 
 ---
 
-# 📌 REST API Overview
+# 🐳 Docker
 
-| Module | Endpoints |
-|---------|-----------|
-| Authentication | Register, Login, Logout, Refresh Token |
-| Users | Search, Profile, Update |
-| Posts | CRUD, Feed |
-| Comments | CRUD |
-| Likes | Like & Unlike |
-| Shares | Share Posts |
-| Skills | CRUD |
-| Experience | CRUD |
-| Education | CRUD |
-| Connections | Send, Accept, Reject |
-| Followers | Follow, Unfollow |
-| Groups | Create, Join, Leave |
-| Notifications | List, Mark Read |
-
----
-
-# 🔒 Security
-
-The application uses **Spring Security** with **JWT Authentication**.
-
-Authentication Flow
-
+```bash
+docker compose up --build
 ```
-Register
-     │
-     ▼
-Login
-     │
-     ▼
-JWT Token
-     │
-     ▼
-Authorization Header
-
-Bearer <token>
-```
-
-Protected endpoints require a valid JWT access token.
 
 ---
 
 # 🧪 Testing
-
-Run all tests
 
 ```bash
 mvn test
@@ -337,36 +352,32 @@ mvn test
 
 ---
 
-# 📈 Future Enhancements
+# 🚀 Roadmap
 
-- Chat & Messaging
-- Video Uploads
-- AI Job Recommendations
-- Resume Builder
-- Elasticsearch
-- Redis Caching
-- Docker Deployment
-- Kubernetes
-- CI/CD Pipeline
-- AWS Deployment
+* AI Job Recommendations
+* Resume Builder
+* Resume Parsing
+* Real-Time Chat
+* Video Calling
+* Elasticsearch
+* Kubernetes Deployment
+* AWS Deployment
+* GitHub Actions CI/CD
+* Microservices Architecture
+* GraphQL API
+* WebSockets
 
 ---
 
 # 🤝 Contributing
 
-Contributions are welcome!
+Contributions, issues, and feature requests are welcome!
 
 1. Fork the repository
-2. Create a new branch
+2. Create your feature branch
 3. Commit your changes
 4. Push your branch
 5. Open a Pull Request
-
----
-
-# ⭐ Support
-
-If you found this project helpful, consider giving it a ⭐ on GitHub.
 
 ---
 
@@ -374,18 +385,18 @@ If you found this project helpful, consider giving it a ⭐ on GitHub.
 
 **Ashraf Khan**
 
-GitHub: https://github.com/ashrafkhanlive
+📧 [ashrafkhanconnect@gmail.com](mailto:ashrafkhanconnect@gmail.com)
 
-LinkedIn: https://linkedin.com/in/ashraf-khan-code
+💻 GitHub: [https://github.com/ashrafkhanlive](https://github.com/ashrafkhanlive)
 
-Email: ashrafkhanconnect@gmail.com
+💼 LinkedIn: [https://linkedin.com/in/ashraf-khan-code](https://linkedin.com/in/ashraf-khan-code)
 
 ---
 
 <div align="center">
 
-### 🚀 Building the future of professional networking with Spring Boot
+## ⭐ If you found this project useful, don't forget to leave a star!
 
-⭐ Star this repository if you like it!
+### 🚀 Building scalable professional networking platforms with Java, Spring Boot & React.
 
 </div>
